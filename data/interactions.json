@@ -159,5 +159,1104 @@
     "type": "neutre",
     "intensite": "faible",
     "confiance": "faible"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "carotte",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "fraisier",
+    "type": "compagnonnage",
+    "intensite": "forte",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "tomate",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "concombre",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "betterave",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "framboisier",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "oignon",
+    "plante_b": "laitue",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "oignon",
+    "plante_b": "concombre",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "oignon",
+    "plante_b": "tomate",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "oignon",
+    "plante_b": "panais",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "oignon",
+    "plante_b": "betterave",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "oignon",
+    "plante_b": "mache",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "poireau",
+    "plante_b": "carotte",
+    "type": "compagnonnage",
+    "intensite": "forte",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "poireau",
+    "plante_b": "celeri_branche",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "poireau",
+    "plante_b": "fraisier",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "poireau",
+    "plante_b": "tomate",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "poireau",
+    "plante_b": "epinard",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "poireau",
+    "plante_b": "mache",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "haricot_nain",
+    "type": "competition_racinaire",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "haricot_grimpant",
+    "type": "competition_racinaire",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "petit_pois",
+    "type": "competition_racinaire",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "feve",
+    "type": "competition_racinaire",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "chou_pomme",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "asperge",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "artichaut",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "ail",
+    "plante_b": "pomme_de_terre",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "oignon",
+    "plante_b": "haricot_grimpant",
+    "type": "competition_racinaire",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "oignon",
+    "plante_b": "petit_pois",
+    "type": "competition_racinaire",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "oignon",
+    "plante_b": "feve",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "oignon",
+    "plante_b": "chou_pomme",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "oignon",
+    "plante_b": "asperge",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "echalote",
+    "plante_b": "haricot_nain",
+    "type": "competition_racinaire",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "echalote",
+    "plante_b": "petit_pois",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "echalote",
+    "plante_b": "asperge",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "poireau",
+    "plante_b": "haricot_nain",
+    "type": "competition_racinaire",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "poireau",
+    "plante_b": "petit_pois",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "poireau",
+    "plante_b": "feve",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "ciboulette",
+    "plante_b": "haricot_nain",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "ciboulette",
+    "plante_b": "feve",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "celeri_branche",
+    "plante_b": "chou_pomme",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "chou_pomme",
+    "plante_b": "laitue",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "chou_pomme",
+    "plante_b": "betterave",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "chou_pomme",
+    "plante_b": "epinard",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "chou_pomme",
+    "plante_b": "petit_pois",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "chou_pomme",
+    "plante_b": "tomate",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "chou_pomme",
+    "plante_b": "concombre",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "chou_pomme",
+    "plante_b": "pomme_de_terre",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "chou_fleur",
+    "plante_b": "celeri_branche",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "chou_fleur",
+    "plante_b": "haricot_nain",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "chou_fleur",
+    "plante_b": "laitue",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "chou_fleur",
+    "plante_b": "tomate",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "brocoli",
+    "plante_b": "celeri_branche",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "brocoli",
+    "plante_b": "pomme_de_terre",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "pak_choi",
+    "plante_b": "fraisier",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "pak_choi",
+    "plante_b": "epinard",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "pak_choi",
+    "plante_b": "haricot_nain",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "chou_pomme",
+    "plante_b": "chou_fleur",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "chou_pomme",
+    "plante_b": "brocoli",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "chou_fleur",
+    "plante_b": "brocoli",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "chou_pomme",
+    "plante_b": "radis",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "pomme_de_terre",
+    "plante_b": "chou_fleur",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "haricot_nain",
+    "plante_b": "pomme_de_terre",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "haricot_nain",
+    "plante_b": "concombre",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "haricot_nain",
+    "plante_b": "betterave",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "haricot_nain",
+    "plante_b": "fraisier",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "haricot_nain",
+    "plante_b": "laitue",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "haricot_nain",
+    "plante_b": "aubergine",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "haricot_nain",
+    "plante_b": "celeri_branche",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "haricot_nain",
+    "plante_b": "epinard",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "haricot_nain",
+    "plante_b": "courgette",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "petit_pois",
+    "plante_b": "carotte",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "petit_pois",
+    "plante_b": "radis",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "petit_pois",
+    "plante_b": "navet",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "petit_pois",
+    "plante_b": "laitue",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "petit_pois",
+    "plante_b": "epinard",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "petit_pois",
+    "plante_b": "pomme_de_terre",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "petit_pois",
+    "plante_b": "courgette",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "petit_pois",
+    "plante_b": "concombre",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "haricot_grimpant",
+    "plante_b": "concombre",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "haricot_grimpant",
+    "plante_b": "potiron",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "feve",
+    "plante_b": "pomme_de_terre",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "feve",
+    "plante_b": "artichaut",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "haricot_nain",
+    "plante_b": "radis",
+    "type": "neutre",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "haricot_nain",
+    "plante_b": "petit_pois",
+    "type": "neutre",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "haricot_nain",
+    "plante_b": "fenouil",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "haricot_grimpant",
+    "plante_b": "fenouil",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "tomate",
+    "plante_b": "fenouil",
+    "type": "competition_racinaire",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "tomate",
+    "plante_b": "persil",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "tomate",
+    "plante_b": "asperge",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "tomate",
+    "plante_b": "celeri_branche",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "tomate",
+    "plante_b": "epinard",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "tomate",
+    "plante_b": "pomme_de_terre",
+    "type": "competition_racinaire",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "tomate",
+    "plante_b": "potiron",
+    "type": "competition_lumiere",
+    "intensite": "moyenne",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "tomate",
+    "plante_b": "concombre",
+    "type": "competition_eau",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "aubergine",
+    "plante_b": "piment",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "aubergine",
+    "plante_b": "persil",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "aubergine",
+    "plante_b": "pomme_de_terre",
+    "type": "competition_racinaire",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "aubergine",
+    "plante_b": "oignon",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "basilic",
+    "plante_b": "piment",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "epinard",
+    "plante_b": "fraisier",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "epinard",
+    "plante_b": "radis",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "epinard",
+    "plante_b": "laitue",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "epinard",
+    "plante_b": "betterave",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "celeri_branche",
+    "plante_b": "epinard",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "laitue",
+    "plante_b": "radis",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "laitue",
+    "plante_b": "fraisier",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "laitue",
+    "plante_b": "betterave",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "laitue",
+    "plante_b": "navet",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "laitue",
+    "plante_b": "concombre",
+    "type": "neutre",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "laitue",
+    "plante_b": "persil",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "laitue",
+    "plante_b": "cresson_fontaine",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "laitue",
+    "plante_b": "panais",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "fenouil",
+    "plante_b": "laitue",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "fenouil",
+    "plante_b": "chicoree_frisee",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "fenouil",
+    "plante_b": "concombre",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "fenouil",
+    "plante_b": "chou_pomme",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "concombre",
+    "plante_b": "basilic",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "celeri_branche",
+    "plante_b": "persil",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "carotte",
+    "plante_b": "betterave",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "fraisier",
+    "plante_b": "thym",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "artichaut",
+    "plante_b": "laitue",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "artichaut",
+    "plante_b": "epinard",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "asperge",
+    "plante_b": "persil",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "asperge",
+    "plante_b": "poireau",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "asperge",
+    "plante_b": "menthe",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "asperge",
+    "plante_b": "betterave",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "asperge",
+    "plante_b": "blette",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "asperge",
+    "plante_b": "chicoree_frisee",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "courgette",
+    "plante_b": "oignon",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "courgette",
+    "plante_b": "ciboulette",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "melon",
+    "plante_b": "laitue",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "courgette",
+    "plante_b": "concombre",
+    "type": "competition_eau",
+    "intensite": "faible",
+    "confiance": "moyenne"
+  },
+  {
+    "plante_a": "potiron",
+    "plante_b": "laitue",
+    "type": "competition_lumiere",
+    "intensite": "moyenne",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "potiron",
+    "plante_b": "courgette",
+    "type": "competition_eau",
+    "intensite": "moyenne",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "pasteque",
+    "plante_b": "melon",
+    "type": "competition_eau",
+    "intensite": "moyenne",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "melon",
+    "plante_b": "concombre",
+    "type": "competition_eau",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "framboisier",
+    "plante_b": "fraisier",
+    "type": "competition_racinaire",
+    "intensite": "moyenne",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "menthe",
+    "plante_b": "persil",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "artichaut",
+    "plante_b": "radis",
+    "type": "competition_lumiere",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "rhubarbe",
+    "plante_b": "fraisier",
+    "type": "competition_lumiere",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "tomate_cerise",
+    "plante_b": "basilic",
+    "type": "compagnonnage",
+    "intensite": "moyenne",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "tomate_cerise",
+    "plante_b": "persil",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "tomate_cerise",
+    "plante_b": "carotte",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "tomate_cerise",
+    "plante_b": "pomme_de_terre",
+    "type": "competition_racinaire",
+    "intensite": "moyenne",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "tomate_cerise",
+    "plante_b": "tomate",
+    "type": "competition_eau",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "chou_kale",
+    "plante_b": "celeri_branche",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "chou_kale",
+    "plante_b": "betterave",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "chou_kale",
+    "plante_b": "ail",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "chou_kale",
+    "plante_b": "chou_pomme",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "roquette",
+    "plante_b": "carotte",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "roquette",
+    "plante_b": "petit_pois",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "roquette",
+    "plante_b": "laitue",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "roquette",
+    "plante_b": "radis",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "coriandre",
+    "plante_b": "carotte",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "coriandre",
+    "plante_b": "fenouil",
+    "type": "competition_racinaire",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "groseillier",
+    "plante_b": "ail",
+    "type": "compagnonnage",
+    "intensite": "faible",
+    "confiance": "faible"
+  },
+  {
+    "plante_a": "groseillier",
+    "plante_b": "fraisier",
+    "type": "competition_lumiere",
+    "intensite": "faible",
+    "confiance": "faible"
   }
 ]
