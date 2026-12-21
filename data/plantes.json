@@ -29,11 +29,11 @@
       "ete"
     ],
     "rendement": {
-      "valeur": 4.5,
+      "valeur": 3.3,
       "unite": "kg/m2",
       "duree_jours": 90,
-      "source": null,
-      "niveau_confiance": "faible"
+      "source": "SNHF 2018, jardiniers amateurs (cité par lefrugalisme.com/autonomie-alimentaire)",
+      "niveau_confiance": "moyenne"
     }
   },
   {
@@ -67,11 +67,11 @@
       "automne"
     ],
     "rendement": {
-      "valeur": 2.1,
+      "valeur": 3.9,
       "unite": "kg/m2",
       "duree_jours": 60,
-      "source": null,
-      "niveau_confiance": "faible"
+      "source": "SNHF 2018, jardiniers amateurs (cité par lefrugalisme.com/autonomie-alimentaire)",
+      "niveau_confiance": "moyenne"
     }
   },
   {
@@ -105,11 +105,11 @@
       "automne"
     ],
     "rendement": {
-      "valeur": 3,
+      "valeur": 2.4,
       "unite": "kg/m2",
       "duree_jours": 80,
-      "source": null,
-      "niveau_confiance": "faible"
+      "source": "SNHF 2018, jardiniers amateurs (cité par lefrugalisme.com/autonomie-alimentaire)",
+      "niveau_confiance": "moyenne"
     }
   },
   {
@@ -179,11 +179,11 @@
       "ete"
     ],
     "rendement": {
-      "valeur": 6,
+      "valeur": 4.5,
       "unite": "kg/m2",
       "duree_jours": 100,
-      "source": null,
-      "niveau_confiance": "faible"
+      "source": "SNHF 2018, jardiniers amateurs (cité par lefrugalisme.com/autonomie-alimentaire)",
+      "niveau_confiance": "moyenne"
     }
   },
   {
@@ -290,11 +290,11 @@
       "ete"
     ],
     "rendement": {
-      "valeur": 1.5,
+      "valeur": 2.8,
       "unite": "kg/m2",
       "duree_jours": 70,
-      "source": null,
-      "niveau_confiance": "faible"
+      "source": "SNHF 2018, jardiniers amateurs (cité par lefrugalisme.com/autonomie-alimentaire)",
+      "niveau_confiance": "moyenne"
     }
   },
   {
@@ -443,11 +443,11 @@
       "ete"
     ],
     "rendement": {
-      "valeur": 2,
+      "valeur": 2.0,
       "unite": "kg/m2",
       "duree_jours": 120,
-      "source": null,
-      "niveau_confiance": "faible"
+      "source": "SNHF 2018, jardiniers amateurs (cité par lefrugalisme.com/autonomie-alimentaire)",
+      "niveau_confiance": "moyenne"
     }
   },
   {
@@ -482,6 +482,1413 @@
       "valeur": 1,
       "unite": "kg/m2",
       "duree_jours": 80,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "pomme_de_terre",
+    "nom": "Pomme de terre",
+    "famille": "Solanacées",
+    "hauteur_cm": 60,
+    "profondeur_racines_cm": 45,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 40,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": 2,
+      "optimal_min": 15,
+      "optimal_max": 20,
+      "max_survie": 30
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "eleve",
+      "K": "eleve"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost",
+      "sableux"
+    ],
+    "saison": [
+      "printemps",
+      "ete"
+    ],
+    "rendement": {
+      "valeur": 2.9,
+      "unite": "kg/m2",
+      "duree_jours": 100,
+      "source": "SNHF 2018, jardiniers amateurs (cité par lefrugalisme.com/autonomie-alimentaire)",
+      "niveau_confiance": "moyenne"
+    }
+  },
+  {
+    "id": "tomate_cerise",
+    "nom": "Tomate cerise",
+    "famille": "Solanacées",
+    "hauteur_cm": 150,
+    "profondeur_racines_cm": 40,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 50,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": 10,
+      "optimal_min": 20,
+      "optimal_max": 28,
+      "max_survie": 35
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "eleve",
+      "K": "moyen"
+    },
+    "besoin_eau": "eleve",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost",
+      "fibre_de_coco"
+    ],
+    "saison": [
+      "ete"
+    ],
+    "rendement": {
+      "valeur": 3.0,
+      "unite": "kg/m2",
+      "duree_jours": 80,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "piment",
+    "nom": "Piment doux d'Espelette",
+    "famille": "Solanacées",
+    "hauteur_cm": 70,
+    "profondeur_racines_cm": 35,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 40,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": 13,
+      "optimal_min": 20,
+      "optimal_max": 30,
+      "max_survie": 35
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "moyen",
+      "K": "eleve"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "ete"
+    ],
+    "rendement": {
+      "valeur": 1.0,
+      "unite": "kg/m2",
+      "duree_jours": 110,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "concombre",
+    "nom": "Concombre",
+    "famille": "Cucurbitacées",
+    "hauteur_cm": 150,
+    "profondeur_racines_cm": 40,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 50,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": 12,
+      "optimal_min": 20,
+      "optimal_max": 28,
+      "max_survie": 35
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "moyen",
+      "K": "eleve"
+    },
+    "besoin_eau": "eleve",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost",
+      "fibre_de_coco"
+    ],
+    "saison": [
+      "ete"
+    ],
+    "rendement": {
+      "valeur": 4.0,
+      "unite": "kg/m2",
+      "duree_jours": 70,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "potiron",
+    "nom": "Potiron",
+    "famille": "Cucurbitacées",
+    "hauteur_cm": 50,
+    "profondeur_racines_cm": 60,
+    "taux_croissance": "invasive",
+    "espacement_min_cm": 100,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": 10,
+      "optimal_min": 18,
+      "optimal_max": 28,
+      "max_survie": 35
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "eleve",
+      "K": "eleve"
+    },
+    "besoin_eau": "eleve",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "ete",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 3.0,
+      "unite": "kg/m2",
+      "duree_jours": 130,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "melon",
+    "nom": "Melon charentais",
+    "famille": "Cucurbitacées",
+    "hauteur_cm": 40,
+    "profondeur_racines_cm": 50,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 80,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": 13,
+      "optimal_min": 22,
+      "optimal_max": 30,
+      "max_survie": 38
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "eleve",
+      "K": "eleve"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "ete"
+    ],
+    "rendement": {
+      "valeur": 2.0,
+      "unite": "kg/m2",
+      "duree_jours": 100,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "pasteque",
+    "nom": "Pastèque",
+    "famille": "Cucurbitacées",
+    "hauteur_cm": 40,
+    "profondeur_racines_cm": 60,
+    "taux_croissance": "invasive",
+    "espacement_min_cm": 100,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": 15,
+      "optimal_min": 22,
+      "optimal_max": 32,
+      "max_survie": 40
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "eleve",
+      "K": "eleve"
+    },
+    "besoin_eau": "eleve",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost",
+      "sableux"
+    ],
+    "saison": [
+      "ete"
+    ],
+    "rendement": {
+      "valeur": 2.5,
+      "unite": "kg/m2",
+      "duree_jours": 110,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "poireau",
+    "nom": "Poireau d'hiver",
+    "famille": "Amaryllidacées",
+    "hauteur_cm": 60,
+    "profondeur_racines_cm": 30,
+    "taux_croissance": "lente",
+    "espacement_min_cm": 12,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -15,
+      "optimal_min": 13,
+      "optimal_max": 24,
+      "max_survie": 30
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "automne",
+      "hiver"
+    ],
+    "rendement": {
+      "valeur": 2.5,
+      "unite": "kg/m2",
+      "duree_jours": 150,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "ail",
+    "nom": "Ail blanc",
+    "famille": "Amaryllidacées",
+    "hauteur_cm": 50,
+    "profondeur_racines_cm": 20,
+    "taux_croissance": "lente",
+    "espacement_min_cm": 10,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -15,
+      "optimal_min": 10,
+      "optimal_max": 25,
+      "max_survie": 32
+    },
+    "besoins_nutriments": {
+      "N": "faible",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "faible",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "sableux"
+    ],
+    "saison": [
+      "automne",
+      "hiver",
+      "printemps"
+    ],
+    "rendement": {
+      "valeur": 1.0,
+      "unite": "kg/m2",
+      "duree_jours": 210,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "echalote",
+    "nom": "Échalote",
+    "famille": "Amaryllidacées",
+    "hauteur_cm": 30,
+    "profondeur_racines_cm": 15,
+    "taux_croissance": "lente",
+    "espacement_min_cm": 15,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -10,
+      "optimal_min": 10,
+      "optimal_max": 25,
+      "max_survie": 30
+    },
+    "besoins_nutriments": {
+      "N": "faible",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "faible",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "sableux"
+    ],
+    "saison": [
+      "hiver",
+      "printemps"
+    ],
+    "rendement": {
+      "valeur": 1.2,
+      "unite": "kg/m2",
+      "duree_jours": 150,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "epinard",
+    "nom": "Épinard",
+    "famille": "Amaranthacées",
+    "hauteur_cm": 25,
+    "profondeur_racines_cm": 25,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 15,
+    "exposition": "mi_ombre",
+    "temperature_c": {
+      "min_survie": -10,
+      "optimal_min": 10,
+      "optimal_max": 20,
+      "max_survie": 25
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost",
+      "fibre_de_coco"
+    ],
+    "saison": [
+      "printemps",
+      "automne",
+      "hiver"
+    ],
+    "rendement": {
+      "valeur": 1.5,
+      "unite": "kg/m2",
+      "duree_jours": 50,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "blette",
+    "nom": "Blette (poirée)",
+    "famille": "Amaranthacées",
+    "hauteur_cm": 50,
+    "profondeur_racines_cm": 40,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 30,
+    "exposition": "mi_ombre",
+    "temperature_c": {
+      "min_survie": -5,
+      "optimal_min": 12,
+      "optimal_max": 24,
+      "max_survie": 30
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "printemps",
+      "ete",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 3.0,
+      "unite": "kg/m2",
+      "duree_jours": 70,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "betterave",
+    "nom": "Betterave rouge",
+    "famille": "Amaranthacées",
+    "hauteur_cm": 40,
+    "profondeur_racines_cm": 30,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 15,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -2,
+      "optimal_min": 12,
+      "optimal_max": 22,
+      "max_survie": 28
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "moyen",
+      "K": "eleve"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "sableux"
+    ],
+    "saison": [
+      "printemps",
+      "ete"
+    ],
+    "rendement": {
+      "valeur": 2.5,
+      "unite": "kg/m2",
+      "duree_jours": 90,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "mache",
+    "nom": "Mâche",
+    "famille": "Caprifoliacées",
+    "hauteur_cm": 10,
+    "profondeur_racines_cm": 10,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 10,
+    "exposition": "mi_ombre",
+    "temperature_c": {
+      "min_survie": -15,
+      "optimal_min": 5,
+      "optimal_max": 18,
+      "max_survie": 24
+    },
+    "besoins_nutriments": {
+      "N": "faible",
+      "P": "faible",
+      "K": "faible"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "sableux",
+      "fibre_de_coco"
+    ],
+    "saison": [
+      "automne",
+      "hiver"
+    ],
+    "rendement": {
+      "valeur": 0.6,
+      "unite": "kg/m2",
+      "duree_jours": 70,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "roquette",
+    "nom": "Roquette",
+    "famille": "Brassicacées",
+    "hauteur_cm": 30,
+    "profondeur_racines_cm": 15,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 15,
+    "exposition": "mi_ombre",
+    "temperature_c": {
+      "min_survie": -5,
+      "optimal_min": 10,
+      "optimal_max": 20,
+      "max_survie": 28
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "faible",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "fibre_de_coco"
+    ],
+    "saison": [
+      "printemps",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 1.0,
+      "unite": "kg/m2",
+      "duree_jours": 40,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "chou_pomme",
+    "nom": "Chou pommé",
+    "famille": "Brassicacées",
+    "hauteur_cm": 40,
+    "profondeur_racines_cm": 40,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 50,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -10,
+      "optimal_min": 12,
+      "optimal_max": 20,
+      "max_survie": 28
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "moyen",
+      "K": "eleve"
+    },
+    "besoin_eau": "eleve",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "rendement": {
+      "valeur": 3.0,
+      "unite": "kg/m2",
+      "duree_jours": 120,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "chou_fleur",
+    "nom": "Chou-fleur",
+    "famille": "Brassicacées",
+    "hauteur_cm": 50,
+    "profondeur_racines_cm": 40,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 50,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -2,
+      "optimal_min": 15,
+      "optimal_max": 20,
+      "max_survie": 26
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "moyen",
+      "K": "eleve"
+    },
+    "besoin_eau": "eleve",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "ete",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 1.5,
+      "unite": "kg/m2",
+      "duree_jours": 110,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "brocoli",
+    "nom": "Brocoli",
+    "famille": "Brassicacées",
+    "hauteur_cm": 60,
+    "profondeur_racines_cm": 40,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 45,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -3,
+      "optimal_min": 15,
+      "optimal_max": 20,
+      "max_survie": 27
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "moyen",
+      "K": "eleve"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "ete",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 1.2,
+      "unite": "kg/m2",
+      "duree_jours": 90,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "chou_kale",
+    "nom": "Chou kale",
+    "famille": "Brassicacées",
+    "hauteur_cm": 70,
+    "profondeur_racines_cm": 40,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 45,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -15,
+      "optimal_min": 10,
+      "optimal_max": 20,
+      "max_survie": 26
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "automne",
+      "hiver"
+    ],
+    "rendement": {
+      "valeur": 1.5,
+      "unite": "kg/m2",
+      "duree_jours": 90,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "navet",
+    "nom": "Navet",
+    "famille": "Brassicacées",
+    "hauteur_cm": 30,
+    "profondeur_racines_cm": 25,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 15,
+    "exposition": "mi_ombre",
+    "temperature_c": {
+      "min_survie": -5,
+      "optimal_min": 10,
+      "optimal_max": 20,
+      "max_survie": 26
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "sableux"
+    ],
+    "saison": [
+      "printemps",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 2.5,
+      "unite": "kg/m2",
+      "duree_jours": 60,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "pak_choi",
+    "nom": "Pak choï",
+    "famille": "Brassicacées",
+    "hauteur_cm": 30,
+    "profondeur_racines_cm": 15,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 25,
+    "exposition": "mi_ombre",
+    "temperature_c": {
+      "min_survie": 0,
+      "optimal_min": 13,
+      "optimal_max": 22,
+      "max_survie": 28
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "faible",
+      "K": "moyen"
+    },
+    "besoin_eau": "eleve",
+    "enracinement_eau": true,
+    "substrats_compatibles": [
+      "terreau",
+      "fibre_de_coco"
+    ],
+    "saison": [
+      "printemps",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 2.0,
+      "unite": "kg/m2",
+      "duree_jours": 45,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "cresson_fontaine",
+    "nom": "Cresson de fontaine",
+    "famille": "Brassicacées",
+    "hauteur_cm": 20,
+    "profondeur_racines_cm": 10,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 15,
+    "exposition": "mi_ombre",
+    "temperature_c": {
+      "min_survie": 2,
+      "optimal_min": 10,
+      "optimal_max": 20,
+      "max_survie": 25
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "faible",
+      "K": "moyen"
+    },
+    "besoin_eau": "eleve",
+    "enracinement_eau": true,
+    "substrats_compatibles": [
+      "fibre_de_coco"
+    ],
+    "saison": [
+      "printemps",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 1.5,
+      "unite": "kg/m2",
+      "duree_jours": 50,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "petit_pois",
+    "nom": "Petit pois",
+    "famille": "Fabacées",
+    "hauteur_cm": 60,
+    "profondeur_racines_cm": 30,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 8,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -3,
+      "optimal_min": 10,
+      "optimal_max": 18,
+      "max_survie": 25
+    },
+    "besoins_nutriments": {
+      "N": "faible",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "printemps"
+    ],
+    "rendement": {
+      "valeur": 0.8,
+      "unite": "kg/m2",
+      "duree_jours": 90,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "feve",
+    "nom": "Fève",
+    "famille": "Fabacées",
+    "hauteur_cm": 80,
+    "profondeur_racines_cm": 40,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 20,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -7,
+      "optimal_min": 8,
+      "optimal_max": 18,
+      "max_survie": 25
+    },
+    "besoins_nutriments": {
+      "N": "faible",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "hiver",
+      "printemps"
+    ],
+    "rendement": {
+      "valeur": 1.2,
+      "unite": "kg/m2",
+      "duree_jours": 150,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "haricot_grimpant",
+    "nom": "Haricot grimpant",
+    "famille": "Fabacées",
+    "hauteur_cm": 200,
+    "profondeur_racines_cm": 30,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 20,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": 10,
+      "optimal_min": 16,
+      "optimal_max": 26,
+      "max_survie": 32
+    },
+    "besoins_nutriments": {
+      "N": "faible",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "ete"
+    ],
+    "rendement": {
+      "valeur": 3.0,
+      "unite": "kg/m2",
+      "duree_jours": 80,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "persil",
+    "nom": "Persil plat",
+    "famille": "Apiacées",
+    "hauteur_cm": 30,
+    "profondeur_racines_cm": 30,
+    "taux_croissance": "lente",
+    "espacement_min_cm": 20,
+    "exposition": "mi_ombre",
+    "temperature_c": {
+      "min_survie": -8,
+      "optimal_min": 12,
+      "optimal_max": 22,
+      "max_survie": 30
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "fibre_de_coco"
+    ],
+    "saison": [
+      "printemps",
+      "ete",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 1.0,
+      "unite": "kg/m2",
+      "duree_jours": 80,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "coriandre",
+    "nom": "Coriandre",
+    "famille": "Apiacées",
+    "hauteur_cm": 40,
+    "profondeur_racines_cm": 25,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 15,
+    "exposition": "mi_ombre",
+    "temperature_c": {
+      "min_survie": -5,
+      "optimal_min": 12,
+      "optimal_max": 22,
+      "max_survie": 28
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "faible",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "fibre_de_coco"
+    ],
+    "saison": [
+      "printemps",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 0.6,
+      "unite": "kg/m2",
+      "duree_jours": 50,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "celeri_branche",
+    "nom": "Céleri branche",
+    "famille": "Apiacées",
+    "hauteur_cm": 50,
+    "profondeur_racines_cm": 30,
+    "taux_croissance": "lente",
+    "espacement_min_cm": 30,
+    "exposition": "mi_ombre",
+    "temperature_c": {
+      "min_survie": -3,
+      "optimal_min": 15,
+      "optimal_max": 21,
+      "max_survie": 28
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "moyen",
+      "K": "eleve"
+    },
+    "besoin_eau": "eleve",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "ete",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 3.0,
+      "unite": "kg/m2",
+      "duree_jours": 120,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "fenouil",
+    "nom": "Fenouil bulbeux",
+    "famille": "Apiacées",
+    "hauteur_cm": 60,
+    "profondeur_racines_cm": 35,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 30,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -2,
+      "optimal_min": 15,
+      "optimal_max": 22,
+      "max_survie": 30
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "sableux"
+    ],
+    "saison": [
+      "ete",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 2.0,
+      "unite": "kg/m2",
+      "duree_jours": 90,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "panais",
+    "nom": "Panais",
+    "famille": "Apiacées",
+    "hauteur_cm": 50,
+    "profondeur_racines_cm": 50,
+    "taux_croissance": "lente",
+    "espacement_min_cm": 15,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -15,
+      "optimal_min": 10,
+      "optimal_max": 20,
+      "max_survie": 26
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "sableux"
+    ],
+    "saison": [
+      "automne",
+      "hiver"
+    ],
+    "rendement": {
+      "valeur": 2.0,
+      "unite": "kg/m2",
+      "duree_jours": 150,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "chicoree_frisee",
+    "nom": "Chicorée frisée",
+    "famille": "Astéracées",
+    "hauteur_cm": 30,
+    "profondeur_racines_cm": 30,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 30,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -5,
+      "optimal_min": 12,
+      "optimal_max": 22,
+      "max_survie": 28
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "faible",
+      "K": "moyen"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "ete",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 2.0,
+      "unite": "kg/m2",
+      "duree_jours": 80,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "artichaut",
+    "nom": "Artichaut",
+    "famille": "Astéracées",
+    "hauteur_cm": 120,
+    "profondeur_racines_cm": 60,
+    "taux_croissance": "lente",
+    "espacement_min_cm": 90,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -5,
+      "optimal_min": 13,
+      "optimal_max": 22,
+      "max_survie": 30
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "eleve",
+      "K": "eleve"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "printemps",
+      "ete"
+    ],
+    "rendement": {
+      "valeur": 1.0,
+      "unite": "kg/m2",
+      "duree_jours": 180,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "asperge",
+    "nom": "Asperge",
+    "famille": "Asparagacées",
+    "hauteur_cm": 150,
+    "profondeur_racines_cm": 60,
+    "taux_croissance": "lente",
+    "espacement_min_cm": 40,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -20,
+      "optimal_min": 15,
+      "optimal_max": 25,
+      "max_survie": 32
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "moyen",
+      "K": "eleve"
+    },
+    "besoin_eau": "faible",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "sableux",
+      "terreau"
+    ],
+    "saison": [
+      "printemps"
+    ],
+    "rendement": {
+      "valeur": 0.5,
+      "unite": "kg/m2",
+      "duree_jours": 60,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "rhubarbe",
+    "nom": "Rhubarbe",
+    "famille": "Polygonacées",
+    "hauteur_cm": 90,
+    "profondeur_racines_cm": 50,
+    "taux_croissance": "lente",
+    "espacement_min_cm": 90,
+    "exposition": "mi_ombre",
+    "temperature_c": {
+      "min_survie": -25,
+      "optimal_min": 10,
+      "optimal_max": 22,
+      "max_survie": 28
+    },
+    "besoins_nutriments": {
+      "N": "eleve",
+      "P": "moyen",
+      "K": "moyen"
+    },
+    "besoin_eau": "eleve",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "printemps"
+    ],
+    "rendement": {
+      "valeur": 2.0,
+      "unite": "kg/m2",
+      "duree_jours": 90,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "fraisier",
+    "nom": "Fraisier",
+    "famille": "Rosacées",
+    "hauteur_cm": 25,
+    "profondeur_racines_cm": 20,
+    "taux_croissance": "moyenne",
+    "espacement_min_cm": 30,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -15,
+      "optimal_min": 15,
+      "optimal_max": 25,
+      "max_survie": 30
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "moyen",
+      "K": "eleve"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "fibre_de_coco",
+      "compost"
+    ],
+    "saison": [
+      "printemps",
+      "ete"
+    ],
+    "rendement": {
+      "valeur": 1.0,
+      "unite": "kg/m2",
+      "duree_jours": 70,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "framboisier",
+    "nom": "Framboisier",
+    "famille": "Rosacées",
+    "hauteur_cm": 150,
+    "profondeur_racines_cm": 40,
+    "taux_croissance": "invasive",
+    "espacement_min_cm": 50,
+    "exposition": "plein_soleil",
+    "temperature_c": {
+      "min_survie": -25,
+      "optimal_min": 15,
+      "optimal_max": 25,
+      "max_survie": 32
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "moyen",
+      "K": "eleve"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "ete",
+      "automne"
+    ],
+    "rendement": {
+      "valeur": 1.0,
+      "unite": "kg/m2",
+      "duree_jours": 90,
+      "source": null,
+      "niveau_confiance": "faible"
+    }
+  },
+  {
+    "id": "groseillier",
+    "nom": "Groseillier à grappes",
+    "famille": "Grossulariacées",
+    "hauteur_cm": 120,
+    "profondeur_racines_cm": 40,
+    "taux_croissance": "lente",
+    "espacement_min_cm": 100,
+    "exposition": "mi_ombre",
+    "temperature_c": {
+      "min_survie": -25,
+      "optimal_min": 12,
+      "optimal_max": 22,
+      "max_survie": 30
+    },
+    "besoins_nutriments": {
+      "N": "moyen",
+      "P": "moyen",
+      "K": "eleve"
+    },
+    "besoin_eau": "moyen",
+    "enracinement_eau": false,
+    "substrats_compatibles": [
+      "terreau",
+      "compost"
+    ],
+    "saison": [
+      "ete"
+    ],
+    "rendement": {
+      "valeur": 1.0,
+      "unite": "kg/m2",
+      "duree_jours": 90,
       "source": null,
       "niveau_confiance": "faible"
     }
