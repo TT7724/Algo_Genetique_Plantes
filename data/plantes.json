@@ -9,11 +9,11 @@
     "espacement_min_cm": 50,
     "exposition": "plein_soleil",
     "temperature_c": {
-      "min_survie": 10,
-      "optimal_min": 20,
-      "optimal_max": 28,
-      "max_survie": 35
-    },
+  "min_survie": 10,
+  "optimal_min": 20,
+  "optimal_max": 28,
+  "max_survie": 35
+},
     "besoins_nutriments": {
       "N": "eleve",
       "P": "eleve",

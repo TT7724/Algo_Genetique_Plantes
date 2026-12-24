@@ -1,61 +1,64 @@
 # Jour 1
-## Je voulais apprendre mais...
-Au début je voulais faire un projet qu'avec l'IA pour découvrir, toutefois le projet s'est transformé en corvé que je faisait sans rien comprendre.
 
-A la fin, je me suis aperçut que ça fonctionnais mais pas comme je voulais, et je n'avais pas la moindre envie de reprendre le projet.
+## Je voulais apprendre mais...
+
+Au début, je voulais faire un projet qu'avec l'IA pour découvrir. Toutefois, le projet s'est transformé en corvée que je faisais sans rien comprendre
+
+À la fin, je me suis aperçu que ça fonctionnait, mais pas comme je voulais, et je n'avais pas la moindre envie de reprendre le projet
 
 ## Donc je me motive !
-Alors je vais m'aider de l'IA en tant que vrai éducateur cette fois ci pour comprendre les démarche à suivre pour être Data Scientist ! 
 
-Je vouals normalement utilisé ce projet pour en parler à ma grand mère qui jardine et pour m'aider à moi même choisir les bonnes plantes à mettre ensemble (car pour l'instant mon bacs ressemble plus à une jungle). Alors c'est parti pour préserver cette envie et de me servir de ce projet comme une vrai expérience !
+Alors, je vais m'aider de l'IA en tant que vrai éducateur cette fois-ci pour comprendre les démarches à suivre pour être Data Scientist !
 
-## Pour aujourd'huis, ce que je prévois 
+Je voulais normalement utiliser ce projet pour en parler à ma grand-mère qui jardine et pour m'aider à moi-même choisir les bonnes plantes à mettre ensemble (car pour l'instant, mon bac ressemble plus à une jungle). Alors, c'est parti pour préserver cette envie et me servir de ce projet comme une vraie expérience !
 
-Le temps de réfléchir et avec l'heure tardive que j'ai commencé, je ne compte pas faire beaucoup de choses aujourd'huis, mais vu que je vais faire beaucoup de réflexion, ça sera : 
- - Bien cadré le sujet
+## Pour aujourd'hui, ce que je prévois
 
-## Bon, j'ai réelement fais quoi alors ?
+Le temps de réfléchir et avec l'heure tardive à laquelle j'ai commencé, je ne compte pas faire beaucoup de choses aujourd'hui, mais vu que je vais faire beaucoup de réflexion, ça sera :
 
-### - Le cardre du projet
+- Bien cadrer le sujet
 
-Cadrer le projet, et mieux qu'a mes débuts 
+## Bon, j'ai réellement fait quoi alors ?
 
-L'objectif sera donc de maximiser la production selon le potentiel de chaque plantes --> selon le potentiel de chaque plante car c'est plus facile pour un pied de tomate de faire 1Kg de tomate que d'avoir 1Kg de salade.
+### - Le cadre du projet
 
-En entrée on aura : 
-- un bac (dimension et contenu donné par l'utilisateur)
-- potentiellement des plantes imposées
+Cadrer le projet, et mieux qu'à mes débuts
 
-En sortie on aura plusieurs solution de combinaison de plantes
+L'objectif sera donc de maximiser la production selon le potentiel de chaque plante --> selon le potentiel de chaque plante, car c'est plus facile pour un pied de tomate de faire 1 kg de tomates que d'avoir 1 kg de salade
 
-Je pars sur l'hypotèse que plus la plantes est en bonne santé, mieux elle produira -> donc la santé sera un facteur 
+En entrée, on aura :
+- Un bac (dimensions et contenu donnés par l'utilisateur)
+- Potentiellement des plantes imposées
 
-Au niveau des contraintes qui pourront déselectionner certaines plantes : 
-- la température 
-- la taille des racines
-- si le bac contient de l'eau ou de la terre 
-- la lumiosité 
-- l'espace dans le bac
+En sortie, on aura plusieurs solutions de combinaisons de plantes
 
+Je pars sur l'hypothèse que plus la plante est en bonne santé, mieux elle produira -> donc la santé sera un facteur
 
-Je ferais un tableau plus beau, mais voici à quoi ressemble le cadre du projet 
+Au niveau des contraintes qui pourront désélectionner certaines plantes :
+- La température
+- La taille des racines
+- Si le bac contient de l'eau ou de la terre
+- La luminosité
+- L'espace dans le bac
+
+Je ferai un tableau plus beau, mais voici à quoi ressemble le cadre du projet
 
 ### - La sortie ne sera pas que des combinaisons
 
-Mon chère tuteur Claude (que je vais peut être appeler Cloclo) m'a dit d'immaginer ce que j'aurais en sortie, et c'est vrai qu'avoir que des combinsaisons est un peu léger pour un utilisateurs
+Mon cher tuteur Claude (que je vais peut-être appeler Cloclo) m'a dit d'imaginer ce que j'aurais en sortie, et c'est vrai qu'avoir que des combinaisons est un peu léger pour un utilisateur
 
-Je suis donc parti sur plusieurs colonne : 
+Je suis donc parti sur plusieurs colonnes :
 - Le nombre de plantes
 - Le nombre de variétés
 - Le score
-- Les potentiels récolte (sur 1 mois ou une saison, je ne sais pas encore)
+- Les récoltes potentielles (sur 1 mois ou une saison, je ne sais pas encore)
 - Un indicateur de santé (si ça marche, why not)
-- les forces et faiblesse (si réalisable, mais why not to)
-- L'espace utile / vide dans le bac (accompagné d'un graphique d'un espace rempli de carré) 
+- Les forces et faiblesses (si réalisable, mais why not)
+- L'espace utile / vide dans le bac (accompagné d'un graphique d'un espace rempli de carrés)
 
-Accompagné bien sur de la combinsaison de plantes avec un graphique en bar horizontal 
+Accompagné, bien sûr, de la combinaison de plantes avec un graphique en barres horizontales
 
-Avec ça, j'espère avoir assez bien cadré 
+Avec ça, j'espère avoir assez bien cadré
 
 
 
@@ -65,21 +68,21 @@ Avec ça, j'espère avoir assez bien cadré
 
 On parle maintenant de l'exploration des données
 
-Et bien pas grand chose à dire, il y a 2 colonnes comportant des objets qui sont enfaite des listes
+Eh bien, pas grand-chose à dire, il y a 2 colonnes comportant des objets qui sont en fait des listes
 
-Si, j'ai revus comment faire un filtre `filtre = plante["saison"].map(lambda x: "ete" in x)` et `plante[filtre]["saison"]`
-maintenant je fais un jolis excel pour voir chaque colonne 
+Si, j'ai revu comment faire un filtre : `filtre = plante["saison"].map(lambda x: "ete" in x)` et `plante[filtre]["saison"]`
 
-Note pour ma part le taux de croissance mélange à la fois la vitesse de croissance et le comportement avec invasive
+Maintenant, je fais un joli Excel pour voir chaque colonne
 
-ce que j'ai appris : 
-- à applatir un json avec json_normalized
-- a filtrer des donné avec un bon .map(lambda) que j'espère encore utilisé avant que j'oubli
-- compter des valeur avec explode et values_counts
+Note pour ma part : le taux de croissance mélange à la fois la vitesse de croissance et le comportement invasif
 
+Ce que j'ai appris :
+- À aplatir un JSON avec `json_normalize`
+- À filtrer des données avec un bon `.map(lambda)` que j'espère encore utiliser avant que je l'oublie
+- À compter des valeurs avec `explode` et `value_counts`
 
-voici aussi un petit récapitulatif des informations dans le json
-# Structure de la base de données des plantes
+Voici aussi un petit récapitulatif des informations dans le JSON
+## Structure de la base de données des plantes
 
 | Colonne | Type | Unité | Sens | Doute éventuel |
 |---|---|---|---|---|
@@ -108,6 +111,78 @@ voici aussi un petit récapitulatif des informations dans le json
 | `rendement.source` | `str` | Aucun | Source des données relatives au rendement | Aucun |
 | `rendement.niveau_confiance` | `str` | Choix | Niveau de confiance associé à la donnée de rendement | Aucun |
 
-maintenant je vais m'intéressé à la qualité des données, et j'ai déjà commencé en voyant que dans rendement.source il y avait plusieurs lignes vides, mais en vrai je peut mettre ça de coté vu que les données ont été regroupé par l'IA
+Maintenant, je vais m'intéresser à la qualité des données, et j'ai déjà commencé en voyant que dans `rendement.source`, il y avait plusieurs lignes vides, mais en vrai, je peux mettre ça de côté vu que les données ont été regroupées par l'IA
 
-Avec describe, on peut voir que les colonne n'étant aps des object ou str sont bien pleine avec un count de 50 
+Avec `describe`, on peut voir que les colonnes n'étant pas des `object` ou `str` sont bien remplies, avec un `count` de 50 et un `min` supérieur à 0
+
+---------
+# Jour 5
+Mon but est pour l'instant de trouver un moyen de vérifier que l'ensemble des colonnes ne sont pas vides
+
+Ma première méthode est un peu simple et pas efficace : c'est de faire `plante["taux_croissance"].value_counts().sum()` et ainsi avoir un résultat de 50 ou pas
+
+`.info()` est une méthode pandas super pour à la fois voir les `dtype` et le nombre de valeurs non-Null par colonne
+
+Ça aide bien, on voit qu'il y a juste `rendement.source` qui a des manques, mais pour le moment (même si c'est important en temps normal), je ne vais pas m'en soucier car les informations sont de base rassemblées par IA. Qu'elles soient vraies ou fausses, je préfère continuer mon projet et faire une vérification des données après (même si normalement, j'aurais dû le faire avant)
+
+Maintenant, on s'attaque à la qualité -> la logique des données
+
+Comme je n'ai pas d'expertise, les seules données que je peux juger comme pas normales sont la température optimale et de survie -> la survie min/max doit toujours se situer entre l'opti min/max
+
+En utilisant (comme précédemment) une liste remplie de True/False après un test, j'ai pu faire un détecteur automatique qui montre la ligne problématique si jamais une erreur intervient
+
+Ce que j'ai appris :
+- Repérer des valeurs manquantes (via `info` ou `isna`)
+- Écrire des règles et les tester (les températures)
+
+Donc, le nettoyage des données est fait
+
+Je passe maintenant à l'exploration des données via des graphiques
+
+
+---------
+# Jour 6
+
+pour la partie graphique, j'ai de base envie de faire une multitude de graphique, néanmoins, je sais que ça ne sert pas. Cloclo m'a orienté en me disant qu'un graphique doit répondre à une question et quel partie du projet éclair t-il
+## Liste des questions
+Donc je vais me faire une petite liste : 
+| Question | donnée utilisé | type de graphique possible |
+|---|---|---|
+| Combien de plante je vais voir apparaitre selon la saison ?  | Saison | camembert |
+| Combien de plante je vais voir apparaitre si je fait de la culture dans l'eau ?| enracinement_eau| camembert|
+| Combien de plante je vais voir apparaitre selon le substrat ?| substract| camembert|
+| Quel plante je vais voir apparaitre selon la profondeur du bac ?| taille des racine (ordre croissant)| lineplot|
+| Pareil avec la hauteur du bac ?| taille des plante (ordre croissant)| lineplot|
+| pour une température donnée, combien de plantes survivent ? Et lesquelles sont dans leur zone optimale ?| température (min, max, survie, optimal) | boxplot|
+| (Quand les données seront mieux travaillé) Quel est la fiabilité global des données?| rendement.niveau_confiance| camembert |
+| Est ce que le taux de croissance influe sur le rendement ?| rendement.valeur et taux_croissance| matrice de correlation |
+
+
+il y a eu quelque modification 
+## Les saisons : Combien de plante je vais voir apparaitre selon la saison ?
+Pour la première question sur les saison, je voulais de base mettre un camambert, mais vu que la colonne des saison contenait une liste, il y avais à la fin plus de saison que de ligne (82 pour 50 plantes)
+
+Je suis donc parti sur un graphique en bar
+
+J'ai pu refaire une petite fonction pour compter le nombre de plante dans chaque saison `return plante["saison"].map(lambda x: saison in x).sum()`
+
+Mais si jamais l'orthographe change, je vais devoir recommencé mon code vu que j'ai mis les saison en dur 
+
+J'ai donc réaliser mon premier graphique du projet accompagné d'un tableau regroupant les noms des plantes par saison
+
+## La température : Pour une température donnée, combien de plantes survivent ? Et lesquelles sont dans leur zone optimale ?
+
+Maintenant je cherche à trouver un moyen de voir facilement vers quel température il y a le plus de plantes
+
+J'ai d'abord pensé à un graphique avec sur l'axe des abscisses, la température et sur l'axe des ordonnés, toute les plantes
+
+Quand une plante parcourras ça température via un heatmap, les valeurs passeront de blanc à jaune puis vert pour indiqué que la plante est dans une bonne situation ou pas
+
+Pour ça j'ai revus comment obtenir une valeur depuis un DataFrame `plante.loc[plante["nom"] == nom_pla, "temperature_c.optimal_max"].values[0]`. Grâce à ça, je vais pouvoir renvoyer des nombres quans la température se situe dans la survie, ou l'optimal
+
+J'ai aussi prévu un code qui cherche l'id si les noms ne sont pas unique, mais je le garde de coté car pour le moment je n'en n'ai pas besoin
+
+Je vais m'arrêter sur la création du tableau à 2 dimensions, demain je continue et termine le graphique
+
+-----
+# Jour 7
